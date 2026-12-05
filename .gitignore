@@ -1,0 +1,16 @@
+# Keil MDK User-specific GUI layout
+*.uvguix.*
+
+# Keil MDK intermediate build files
+*.o
+*.d
+*.i
+*.lst
+*.crf
+*.dep
+*.build_log.htm
+_build/
+
+# Ensure firmware binaries and project files are tracked
+!*.bin
+!*.hex
